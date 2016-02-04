@@ -10,7 +10,7 @@ The json is than placed into a dataframe.
 ## to install this package use
 
     library(devtools)
-    install_github("imdb", "rmhogervorst")
+    install_github("rmhogervorst/imdb")
     library(imdb)
 
 ## to use this package
